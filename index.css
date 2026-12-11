@@ -33,6 +33,10 @@ body {
 	box-shadow: 0 0 2em 0 black;
 }
 
+body > main p {
+	line-height: 1.5;
+}
+
 body > main :link {
 	color: var(--dark);
 }
