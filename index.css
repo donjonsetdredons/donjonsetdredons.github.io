@@ -221,3 +221,7 @@ a.social > img:hover {
 	box-shadow: 0 0 1em 0 white;
 	transform: scale(1.25);
 }
+
+abbr:hover {
+	cursor: help;
+}
